@@ -1,3 +1,3 @@
-## Gitについて
+# Gitについて
 + [概要](https://github.com/yamamura-k/Practice/wiki/Gitについて%5B概要%5D)
 + [使い方](https://github.com/yamamura-k/Practice/wiki/Gitについて%5Bインストール・使い方%5D)
