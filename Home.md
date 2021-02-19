@@ -10,4 +10,4 @@ Welcome to the Practice wiki!
 ↓一例
 + CUDA C
 + OpenCL
-+ number
++ numba
